@@ -1,0 +1,24 @@
+{
+  "smtp": {
+    "server": "smtp.office365.com",
+    "port": 587,
+    "useSsl": true,
+    "from": "backups@yourcompany.com",
+    "username": "backups@yourcompany.com",
+    "passwordFile": "C:\\BackupMailer\\smtp-password.xml",
+    "password": null
+  },
+  "jobs": [
+    {
+      "name": "WeeklyBackups",
+      "sourceFolder": "C:\\WeeklyBackUps",
+      "sentFolder": "C:\\WeeklyBackUpsSent",
+      "recipients": [
+        "person1@yourcompany.com",
+        "person2@yourcompany.com"
+      ],
+      "zipPrefix": "WeeklyBackup",
+      "maxAttachmentMB": 25
+    }
+  ]
+}
